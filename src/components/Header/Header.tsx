@@ -74,7 +74,7 @@ const Header: React.FC = () => {
           >
             <img
               className={styles.logo}
-              src="https://res.cloudinary.com/dptdloagw/image/upload/v1777322694/icono-marca_kd9zcs.svg"
+              src="https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/icono-marca.svg"
               alt="Zenón Ponce Odontología"
               width={198}
               height={44}

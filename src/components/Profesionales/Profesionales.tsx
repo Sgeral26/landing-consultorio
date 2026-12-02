@@ -13,7 +13,7 @@ const Profesionales: React.FC = () => {
           <div className={styles.card}>
             <img
               className={styles.foto}
-              src="https://res.cloudinary.com/dptdloagw/image/upload/v1775480228/zenon_nakvzc.jpg"
+              src="https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/zenon.jpg"
               alt="Zenón Ponce"
             />
             <div className={styles.titulo}>
@@ -30,7 +30,7 @@ const Profesionales: React.FC = () => {
           <div className={styles.card}>
             <img
               className={styles.foto}
-              src="https://res.cloudinary.com/dptdloagw/image/upload/v1775480228/luis_sjcbpm.jpg"
+              src="https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/luis.jpg"
               alt="Luis Borel"
             />
             <div className={styles.titulo}>
@@ -44,7 +44,7 @@ const Profesionales: React.FC = () => {
           <div className={styles.card}>
             <img
               className={styles.foto}
-              src="https://res.cloudinary.com/dptdloagw/image/upload/v1775480227/juliana_gowrke.jpg"
+              src="https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/juliana.jpg"
               alt="Juliana Schwab"
             />
             <div className={styles.titulo}>

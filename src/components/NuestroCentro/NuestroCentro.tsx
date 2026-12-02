@@ -8,7 +8,7 @@ const NuestroCentro: React.FC = () => {
         <div className={styles.clipPathFrame}>
           <video
             className={styles.centroVideo}
-            src="https://res.cloudinary.com/dptdloagw/video/upload/v1775480307/nuestro_centro_skaw76.mov"
+            src="https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/videos/nuestro-centro.mov"
             autoPlay
             muted
             loop

@@ -12,21 +12,21 @@ type Breakpoint = 'desktop' | 'tablet' | 'mobile'
 const IMAGES = {
   desktop: {
     before:
-      'https://res.cloudinary.com/dptdloagw/image/upload/v1774899467/antes-tablet_n12ujo.png',
+      'https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/antes-tablet.png',
     after:
-      'https://res.cloudinary.com/dptdloagw/image/upload/v1774899467/despues-tablet_yf044q.png',
+      'https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/despues-tablet.png',
   },
   tablet: {
     before:
-      'https://res.cloudinary.com/dptdloagw/image/upload/v1774899467/antes-tablet_n12ujo.png',
+      'https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/antes-tablet.png',
     after:
-      'https://res.cloudinary.com/dptdloagw/image/upload/v1774899467/despues-tablet_yf044q.png',
+      'https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/despues-tablet.png',
   },
   mobile: {
     before:
-      'https://res.cloudinary.com/dptdloagw/image/upload/v1775494664/Rectangle_hxa1fi.png',
+      'https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/rectangle.png',
     after:
-      'https://res.cloudinary.com/dptdloagw/image/upload/v1775494663/Rectangle_1_hadxdm.png',
+      'https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/rectangle-1.png',
   },
 }
 

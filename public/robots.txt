@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://zenonponceodontologia.com.ar/sitemap.xml
+Sitemap: https://www.zenonponceodontologia.com.ar/sitemap.xml

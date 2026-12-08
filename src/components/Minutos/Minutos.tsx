@@ -14,7 +14,7 @@ const Minutos: React.FC = () => {
                 src="/vector-minutos.svg"
                 aria-hidden="true"
               />
-              30 minutos
+              45 minutos
             </span>
             ?
           </b>

@@ -41,22 +41,6 @@ const Profesionales: React.FC = () => {
               </div>
             </div>
           </div>
-          <div className={styles.card}>
-            <img
-              className={styles.foto}
-              src="https://yugufgubtqrrqxacambd.supabase.co/storage/v1/object/public/web/imagenes/juliana.jpg"
-              alt="Juliana Schwab"
-            />
-            <div className={styles.titulo}>
-              <b className={styles.zennPonce}>Juliana Schwab</b>
-              <div className={styles.tituloMatricula}>
-                <div className={styles.dirClnicoZenn}>
-                  Odontóloga UBA especialista en ortodoncia y ortopedia maxilar
-                </div>
-                <div className={styles.dirClnicoZenn}>M.P. 101127</div>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>

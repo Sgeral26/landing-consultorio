@@ -21,7 +21,7 @@ const faqs: FAQItem[] = [
   {
     question: '¿Cómo es la primera consulta?',
     answer:
-      'La primera consulta dura aproximadamente 30 minutos y está diseñada para darte un panorama completo de tu salud bucal. Incluye escaneo digital y un plan de tratamiento claro con opciones y tiempos reales. No vas a salir con dudas: explicamos cada paso, respondemos todo lo que necesitás saber y acordamos juntos cómo seguir. Sin presiones, sin apuros.',
+      'La primera consulta dura aproximadamente 45 minutos y está diseñada para darte un panorama completo de tu salud bucal. Incluye escaneo digital y un plan de tratamiento claro con opciones y tiempos reales. No vas a salir con dudas: explicamos cada paso, respondemos todo lo que necesitás saber y acordamos juntos cómo seguir. Sin presiones, sin apuros.',
   },
   {
     question:

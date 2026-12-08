@@ -1,45 +1,13 @@
 import React, { useState } from 'react'
 import styles from './Opiniones.module.css'
-
-interface Opinion {
-  quote: React.ReactNode
-  author: string
-}
-
-const opinions: Opinion[] = [
-  {
-    quote: (
-      <>
-        “La <b>tecnología digital que usan es increíble</b>. Me hicieron un
-        diseño de sonrisa en minutos y el resultado superó mis expectativas. Un
-        equipo súper profesional, detallista y cálido.”
-      </>
-    ),
-    author: 'Julián Mollo',
-  },
-  {
-    quote: (
-      <>
-        “Tenía mucho miedo a los implantes, pero la calidez de Zenón y su equipo
-        me dio mucha tranquilidad. El proceso fue rápido,{' '}
-        <b>sin dolor y muy preciso</b>. Los recomiendo totalmente.”
-      </>
-    ),
-    author: 'María García',
-  },
-  {
-    quote: (
-      <>
-        “Excelente atención desde el primer día. Valoro mucho la puntualidad y
-        la claridad con la que explican cada tratamiento. Se nota que están
-        <b>a la vanguardia en odontología</b> moderna.”
-      </>
-    ),
-    author: 'Fernando Sánchez',
-  },
-]
+import { resenas } from './resenas'
 
 const Opiniones: React.FC = () => {
+  const opinions = resenas.map((r) => ({
+    quote: <>“{r.texto}”</>,
+    author: r.autor,
+    enlace: r.enlace,
+  }))
   const [current, setCurrent] = useState(0)
   const [prev, setPrev] = useState<number | null>(null)
   const [animating, setAnimating] = useState(false)
@@ -55,6 +23,8 @@ const Opiniones: React.FC = () => {
       setAnimating(false)
     }, 1800)
   }
+
+  if (opinions.length === 0) return null
 
   return (
     <section className={styles.opiniones} id="opiniones">
@@ -76,7 +46,7 @@ const Opiniones: React.FC = () => {
                 <div className={styles.quisqueRutrumAeneanContainer}>
                   {opinions[prev].quote}
                 </div>
-                <b className={styles.julinMollo}>{opinions[prev].author}</b>
+                <a className={styles.julinMollo} href={opinions[prev].enlace} target="_blank" rel="noopener noreferrer">{opinions[prev].author}</a>
               </div>
             )}
             <div
@@ -85,7 +55,7 @@ const Opiniones: React.FC = () => {
               <div className={styles.quisqueRutrumAeneanContainer}>
                 {opinions[current].quote}
               </div>
-              <b className={styles.julinMollo}>{opinions[current].author}</b>
+              <a className={styles.julinMollo} href={opinions[current].enlace} target="_blank" rel="noopener noreferrer">{opinions[current].author} · Google</a>
             </div>
           </div>
         </div>
